@@ -28,7 +28,7 @@ export default function Header() {
 
         {/* 中间标题 - 滚动后显示 */}
         <div
-          className={`absolute left-1/2 -translate-x-1/2 text-center transition-all duration-300 ${
+          className={`absolute left-1/2 hidden -translate-x-1/2 text-center lg:block transition-all duration-300 ${
             scrolled
               ? "translate-y-0 opacity-100"
               : "-translate-y-2 opacity-0 pointer-events-none"
@@ -45,9 +45,12 @@ export default function Header() {
         </div>
 
         {/* 右侧导航 */}
-        <nav className="flex items-center gap-6 text-sm shrink-0">
+        <nav className="flex items-center gap-3 text-sm shrink-0 sm:gap-6">
           <Link href="/" className="text-white/80 transition hover:text-white">
             文章
+          </Link>
+          <Link href="/flyers" className="text-white/80 transition hover:text-white">
+            宣传海报
           </Link>
           <Link href="/about" className="text-white/80 transition hover:text-white">
             关于
