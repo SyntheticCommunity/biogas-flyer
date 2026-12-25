@@ -50,7 +50,7 @@ export default function Header() {
             文章
           </Link>
           <Link href="/flyers" className="text-white/80 transition hover:text-white">
-            宣传画
+            宣传海报
           </Link>
           <Link href="/about" className="text-white/80 transition hover:text-white">
             关于
