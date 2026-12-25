@@ -156,17 +156,17 @@
     "articleSlug": "2026-016"
   },
   {
-    "image": "/flyers/2026/early-1.jpg",
-    "date": "",
-    "title": "早期海报 1",
-    "articleSlug": "2024-001",
-    "month": "06"
-  },
-  {
     "image": "/flyers/2026/early-2.jpg",
-    "date": "",
+    "date": "2026-05-29",
     "title": "早期海报 2",
     "articleSlug": "2026-015",
-    "month": "06"
+    "dateInferred": true
+  },
+  {
+    "image": "/flyers/2026/early-1.jpg",
+    "date": "2026-05-22",
+    "title": "早期海报 1",
+    "articleSlug": "2024-001",
+    "dateInferred": true
   }
 ]
